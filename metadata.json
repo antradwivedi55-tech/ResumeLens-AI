@@ -1,0 +1,6 @@
+{
+  "name": "ResumeLens AI",
+  "description": "AI Resume Analyzer & Job Recommendation System using NLP, TF-IDF vectorization, cosine similarity, and Naive Bayes classification with SQLite history tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
